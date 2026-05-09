@@ -1,0 +1,6 @@
+streamlit==1.45.0
+ultralytics==8.3.146
+opencv-python-headless==4.11.0.86
+pillow==11.2.1
+numpy==2.2.5
+pandas==2.2.3
